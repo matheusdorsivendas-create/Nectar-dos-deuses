@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Néctar dos Deuses</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            padding: 28px 16px 50px;
+            background: #050505;
+            color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .headline {
+            margin-bottom: 26px;
+            color: #ffd900;
+            font-size: clamp(23px, 5vw, 42px);
+            font-weight: 900;
+            line-height: 1.15;
+            text-transform: uppercase;
+        }
+
+        .video-container {
+            width: min(100%, 400px);
+            margin: 0 auto;
+            overflow: hidden;
+            border: 1px solid #242424;
+            border-radius: 14px;
+            background: #000000;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+        }
+
+        video {
+            display: block;
+            width: 100%;
+            aspect-ratio: 9 / 16;
+            background: #000000;
+            object-fit: contain;
+        }
+
+        .oferta {
+            display: none;
+            margin-top: 32px;
+        }
+
+        .oferta.visivel {
+            display: block;
+            animation: aparecer 0.6s ease;
+        }
+
+        .botao-checkout {
+            display: block;
+            width: min(100%, 560px);
+            margin: 0 auto;
+            padding: 21px 18px;
+            border-radius: 12px;
+            background: #16a34a;
+            color: #ffffff;
+            font-size: clamp(18px, 4vw, 26px);
+            font-weight: 900;
+            line-height: 1.2;
+            text-decoration: none;
+            text-transform: uppercase;
+            box-shadow:
+                0 0 0 6px rgba(22, 163, 74, 0.13),
+                0 15px 40px rgba(22, 163, 74, 0.35);
+            animation: pulsar 1.6s infinite;
+            transition:
+                background 0.2s ease,
+                transform 0.2s ease;
+        }
+
+        .botao-checkout:hover {
+            background: #22c55e;
+            transform: translateY(-2px);
+        }
+
+        .texto-seguranca {
+            margin-top: 14px;
+            color: #aaaaaa;
+            font-size: 13px;
+        }
+
+        .descricao {
+            max-width: 580px;
+            margin: 28px auto 0;
+            color: #b5b5b5;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .aviso {
+            max-width: 600px;
+            margin: 38px auto 0;
+            color: #707070;
+            font-size: 11px;
+            line-height: 1.55;
+        }
+
+        @keyframes aparecer {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes pulsar {
+            0%,
+            100% {
+                box-shadow:
+                    0 0 0 5px rgba(22, 163, 74, 0.13),
+                    0 15px 40px rgba(22, 163, 74, 0.3);
+            }
+
+            50% {
+                box-shadow:
+                    0 0 0 12px rgba(22, 163, 74, 0.03),
+                    0 18px 50px rgba(22, 163, 74, 0.48);
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 20px 12px 40px;
+            }
+
+            .headline {
+                margin-bottom: 21px;
+                font-size: 25px;
+            }
+
+            .video-container {
+                border-radius: 10px;
+            }
+
+            .botao-checkout {
+                padding: 19px 15px;
+                font-size: 19px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container">
+
+        <h1 class="headline">
+            Protocolo secreto para deixar o pênis duro sem amolecer
+            e durar o tempo que quiser na hora do sexo
+        </h1>
+
+        <div class="video-container">
+            <video
+                id="video-vsl"
+                controls
+                playsinline
+                preload="metadata"
+            >
+                <source src="./video.mp4" type="video/mp4">
+
+                Seu navegador não conseguiu reproduzir o vídeo.
+            </video>
+        </div>
+
+        <div id="oferta" class="oferta">
+
+            <a
+                class="botao-checkout"
+                href="https://pay.cakto.com.br/wpb5dp3_704592"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Acessar Néctar dos Deuses agora!
+            </a>
+
+            <p class="texto-seguranca">
+                Acesso imediato após a confirmação do pagamento.
+            </p>
+
+        </div>
+
+        <p class="descricao">
+            Néctar dos Deuses é um áudio guiado criado para ajudar homens
+            a reduzir a ansiedade de desempenho, fortalecer a confiança
+            e viver os momentos íntimos com mais calma e segurança.
+        </p>
+
+        <p class="aviso">
+            Este produto possui finalidade educacional e de desenvolvimento
+            pessoal. Não substitui diagnóstico, avaliação, acompanhamento
+            psicológico ou tratamento médico. Os resultados podem variar.
+        </p>
+
+    </main>
+
+    <script>
+        const TEMPO_PARA_MOSTRAR_BOTAO = 140000;
+
+        window.setTimeout(function () {
+            document
+                .getElementById("oferta")
+                .classList.add("visivel");
+        }, TEMPO_PARA_MOSTRAR_BOTAO);
+    </script>
+</body>
+</html>
